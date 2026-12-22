@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vendor Registration — Constructionsetu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="form-panel">
+        <a class="brand" href="index.html" aria-label="Constructionsetu home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span>Constructionsetu</span>
+        </a>
+        <button class="theme-button" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42-1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" />
+          </svg>
+        </button>
+
+        <div class="form-wrap register-mode">
+          <div class="registration-switch" role="group" aria-label="Register as">
+            <button class="role-option active" type="button" data-registration-type="vendor" aria-controls="register-form" aria-pressed="true">Vendor</button>
+            <button class="role-option" type="button" data-registration-type="client" aria-controls="client-form" aria-pressed="false">Client</button>
+          </div>
+
+          <div class="form-heading">
+            <h2 id="registration-title">Vendor registration</h2>
+            <p id="registration-subtitle">Complete your profile to start receiving work opportunities.</p>
+          </div>
+
+          <form id="register-form" class="auth-form active" novalidate>
+            <div class="vendor-grid">
+              <div class="field file-field">
+                <label for="profile-picture">Profile picture *</label>
+                <input id="profile-picture" name="profile_picture" type="file" accept="image/*" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field file-field">
+                <label for="firm-logo">Firm logo *</label>
+                <input id="firm-logo" name="firm_logo" type="file" accept="image/*" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="firm-name">Firm name *</label>
+                <input id="firm-name" name="firm_name" type="text" placeholder="Enter firm name" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="register-name">Name *</label>
+                <input id="register-name" name="name" type="text" placeholder="Enter full name" autocomplete="name" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="phone-number">Phone number *</label>
+                <input id="phone-number" name="phone" type="tel" placeholder="+91 98765 43210" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="whatsapp-number">WhatsApp number available?</label>
+                <select id="whatsapp-number" name="whatsapp">
+                  <option value="" selected>Select option</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="register-email">Email ID *</label>
+                <input id="register-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="dob">Date of birth *</label>
+                <input id="dob" name="dob" type="date" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="firm-type">Firm type *</label>
+                <select id="firm-type" name="firm_type" required>
+                  <option value="" disabled selected>Select firm type</option>
+                  <option>Proprietor</option>
+                  <option>Partnership</option>
+                  <option>Private Limited</option>
+                  <option>Limited</option>
+                  <option>LLP</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="gst-number">GST number</label>
+                <input id="gst-number" name="gst" type="text" placeholder="Enter GST number" />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="msme-registration">MSME registration *</label>
+                <select id="msme-registration" name="msme" required>
+                  <option value="" disabled selected>Select status</option>
+                  <option value="registered">Registered</option>
+                  <option value="not-registered">Not registered</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field file-field">
+                <label for="previous-work">Previous work order</label>
+                <input id="previous-work" name="previous_work" type="file" accept=".pdf,.jpg,.jpeg,.png" />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="vendor-company">Vendor code company</label>
+                <input id="vendor-company" name="vendor_company" type="text" placeholder="Company name" />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="vendor-code">Vendor code number</label>
+                <input id="vendor-code" name="vendor_code" type="text" placeholder="Enter vendor code" />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="pf-esic">PF and ESIC registered *</label>
+                <select id="pf-esic" name="pf_esic" required>
+                  <option value="" disabled selected>Select option</option>
+                  <option>Yes</option>
+                  <option>No</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="category">Category *</label>
+                <select id="category" name="category" required>
+                  <option value="" disabled selected>Select category</option>
+                  <option>Construction</option>
+                  <option>Electrical</option>
+                  <option>Mechanical</option>
+                  <option>Plumbing</option>
+                  <option>Interior &amp; Furnishing</option>
+                  <option>Other</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="subcategory">Sub-category *</label>
+                <input id="subcategory" name="subcategory" type="text" placeholder="Enter sub-category" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="register-password">Password *</label>
+                <div class="password-wrap">
+                  <input id="register-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required />
+                  <button class="password-toggle" type="button" aria-label="Show password">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                  </button>
+                </div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field range-field">
+                <label for="work-range">Range of work: <strong id="range-value">25 km</strong> *</label>
+                <input id="work-range" name="work_range" type="range" min="5" max="200" step="5" value="25" required />
+                <span class="error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <label class="check-row terms">
+              <input type="checkbox" name="terms" required />
+              <span class="custom-check"></span>
+              <span>I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a></span>
+            </label>
+
+            <button class="submit-button" type="submit">Create account <span aria-hidden="true">→</span></button>
+          </form>
+
+          <form id="client-form" class="auth-form" novalidate>
+            <div class="field">
+              <label for="client-company">Company name *</label>
+              <input id="client-company" name="company" type="text" placeholder="Enter company name" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="client-name">Name *</label>
+              <input id="client-name" name="name" type="text" placeholder="Enter full name" autocomplete="name" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="client-email">Email address *</label>
+              <input id="client-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="client-phone">Phone number *</label>
+              <input id="client-phone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="client-password">Password *</label>
+              <div class="password-wrap">
+                <input id="client-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required />
+                <button class="password-toggle" type="button" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                </button>
+              </div>
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <label class="check-row terms">
+              <input type="checkbox" name="terms" required />
+              <span class="custom-check"></span>
+              <span>I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a></span>
+            </label>
+
+            <button class="submit-button" type="submit">Create client account <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+
+        <footer class="form-footer">
+          <span>Copyright © 2026 Constructionsetu</span>
+          <a href="index.html">Back to log in</a>
+        </footer>
+      </section>
+
+      <section class="brand-panel" aria-label="Constructionsetu vendor workspace">
+        <div class="brand-copy">
+          <p class="eyebrow">Built for better projects</p>
+          <h1>Effortlessly manage your vendor operations.</h1>
+          <p class="lede">Manage every vendor project and keep your team moving.</p>
+        </div>
+
+        <div class="dashboard-preview" aria-hidden="true">
+          <div class="dashboard-window">
+            <div class="dashboard-header">
+              <strong>Project overview</strong>
+              <span>Updated today</span>
+            </div>
+            <div class="dashboard-metrics">
+              <div class="dashboard-metric">
+                <small>Active projects</small>
+                <strong>24</strong>
+                <span>+12% this month</span>
+              </div>
+              <div class="dashboard-metric">
+                <small>Completed</small>
+                <strong>18</strong>
+                <span>On schedule</span>
+              </div>
+              <div class="dashboard-metric">
+                <small>Open requests</small>
+                <strong>07</strong>
+                <span>Needs attention</span>
+              </div>
+            </div>
+            <div class="dashboard-chart">
+              <div class="chart-heading">
+                <strong>Weekly activity</strong>
+                <span>Last 7 days</span>
+              </div>
+              <div class="chart-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="dashboard-rows">
+              <span>Project</span><span>Status</span><span>Updated</span>
+              <strong>Northside offices</strong><b>In progress</b><span>Today</span>
+              <strong>Riverside homes</strong><b>Review</b><span>Yesterday</span>
+            </div>
+          </div>
+          <div class="dashboard-float">
+            <small>On-time delivery</small>
+            <div class="progress-ring"><span>94%</span></div>
+            <small>Great work!</small>
+          </div>
+        </div>
+
+        <p class="brand-footer">One workspace for your team, vendors, and projects.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

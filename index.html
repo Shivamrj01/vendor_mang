@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Constructionsetu — Vendor Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="form-panel">
+        <a class="brand" href="index.html" aria-label="Constructionsetu home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span>Constructionsetu</span>
+        </a>
+
+        <button class="theme-button" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" />
+          </svg>
+        </button>
+
+        <div class="form-wrap">
+          <div class="form-heading">
+            <h2>Welcome back</h2>
+            <p>Log in to continue to your workspace.</p>
+          </div>
+
+          <form id="login-form" class="auth-form active" novalidate>
+            <div class="field">
+              <label for="login-email">Email address</label>
+              <input id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="login-password">Password</label>
+                <a href="#">Forgot password?</a>
+              </div>
+              <div class="password-wrap">
+                <input id="login-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required />
+                <button class="password-toggle" type="button" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>
+                </button>
+              </div>
+              <span class="error" aria-live="polite"></span>
+            </div>
+
+            <label class="check-row">
+              <input type="checkbox" name="remember" />
+              <span class="custom-check"></span>
+              <span>Keep me logged in</span>
+            </label>
+
+            <button class="submit-button" type="submit">Log in <span aria-hidden="true">→</span></button>
+          </form>
+
+          <div class="divider"><span>or continue with</span></div>
+
+          <div class="social-buttons">
+            <button type="button" aria-label="Continue with Google">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.4Z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2.1 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1A10 10 0 0 0 2 12c0 1.6.4 3.2 1.1 4.6L6.4 14Z"/><path fill="#EA4335" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.8A10 10 0 0 0 3.1 7.4l3.3 2.6C7.2 7.7 9.4 5.9 12 5.9Z"/></svg>
+              Google
+            </button>
+            <button type="button" aria-label="Continue with Apple">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.54c-.03-3 2.45-4.45 2.56-4.52a5.5 5.5 0 0 0-4.32-2.34c-1.81-.19-3.56 1.1-4.48 1.1-.94 0-2.35-1.08-3.88-1.05a5.72 5.72 0 0 0-4.82 2.95c-2.09 3.61-.53 8.94 1.48 11.87 1.01 1.44 2.18 3.05 3.74 2.99 1.52-.06 2.09-.97 3.92-.97 1.82 0 2.36.97 3.93.93 1.62-.03 2.64-1.44 3.61-2.89a12 12 0 0 0 1.65-3.36 5.17 5.17 0 0 1-3.39-4.71ZM14.02 3.65A5.3 5.3 0 0 0 15.23 0a5.4 5.4 0 0 0-3.5 1.77A5 5 0 0 0 10.5 5.3a4.46 4.46 0 0 0 3.52-1.65Z"/></svg>
+              Apple
+            </button>
+          </div>
+          <p class="register-prompt">Don't have an account? <a href="register.html">Register as Vendor or Client</a></p>
+        </div>
+        <footer class="form-footer">
+          <span>Copyright © 2026 Constructionsetu</span>
+          <a href="#">Privacy Policy</a>
+        </footer>
+      </section>
+
+      <section class="brand-panel" aria-label="Constructionsetu vendor workspace">
+        <div class="brand-copy">
+          <p class="eyebrow">Built for better projects</p>
+          <h1>Effortlessly manage your vendor operations.</h1>
+          <p class="lede">Manage every vendor project and keep your team moving.</p>
+        </div>
+
+        <div class="dashboard-preview" aria-hidden="true">
+          <div class="dashboard-window">
+            <div class="dashboard-header">
+              <strong>Project overview</strong>
+              <span>Updated today</span>
+            </div>
+            <div class="dashboard-metrics">
+              <div class="dashboard-metric">
+                <small>Active projects</small>
+                <strong>24</strong>
+                <span>+12% this month</span>
+              </div>
+              <div class="dashboard-metric">
+                <small>Completed</small>
+                <strong>18</strong>
+                <span>On schedule</span>
+              </div>
+              <div class="dashboard-metric">
+                <small>Open requests</small>
+                <strong>07</strong>
+                <span>Needs attention</span>
+              </div>
+            </div>
+            <div class="dashboard-chart">
+              <div class="chart-heading">
+                <strong>Weekly activity</strong>
+                <span>Last 7 days</span>
+              </div>
+              <div class="chart-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="dashboard-rows">
+              <span>Project</span><span>Status</span><span>Updated</span>
+              <strong>Northside offices</strong><b>In progress</b><span>Today</span>
+              <strong>Riverside homes</strong><b>Review</b><span>Yesterday</span>
+            </div>
+          </div>
+          <div class="dashboard-float">
+            <small>On-time delivery</small>
+            <div class="progress-ring"><span>94%</span></div>
+            <small>Great work!</small>
+          </div>
+        </div>
+
+        <p class="brand-footer">One workspace for your team, vendors, and projects.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
