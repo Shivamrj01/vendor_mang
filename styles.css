@@ -353,6 +353,11 @@ button { cursor: pointer; }
   overflow-y: auto;
   justify-content: flex-start;
 }
+.registration-shell .form-panel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.registration-shell .form-panel::-webkit-scrollbar { display: none; }
 .auth-shell:has(.auth-form.active#register-form) .form-wrap { margin: 24px 0; }
 
 .vendor-grid {
@@ -594,6 +599,6 @@ body.dark .custom-check { border-color: #4a5568; }
   .theme-button { top: 18px; right: 18px; }
   .form-heading h2 { font-size: 28px; }
   .form-wrap.register-mode { width: 100%; }
-  .vendor-grid { grid-template-columns: 1form-panelr; }
+  .vendor-grid { grid-template-columns: 1fr; }
   .range-field { grid-column: auto; }
 }
